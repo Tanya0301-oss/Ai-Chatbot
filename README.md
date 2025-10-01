@@ -1,4 +1,4 @@
-Hello! Welcome to the repository for our simple, browser-based AI Chatbot. This project is a front-end implementation using pure HTML, CSS, and JavaScript to interact with the Google Gemini API.
+Hello! Welcome to the repository for my simple, browser-based AI Chatbot. This project is a front-end implementation using pure HTML, CSS, and JavaScript to interact with the Google Gemini API.
 
 We built this to be a fast, clear, and easy-to-understand example of connecting a basic web interface to a powerful large language model.
 
